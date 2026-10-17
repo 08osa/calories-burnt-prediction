@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+streamlit
+tensorflow  # only needed for app_nn.py
